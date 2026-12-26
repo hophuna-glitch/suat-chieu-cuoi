@@ -1,5 +1,6 @@
 Suất Chiếu Cuối dùng các phần mã nguồn mở và phông chữ dưới đây. Cảm ơn các tác giả.
 Nhạc cụ mẫu: xem nhac/GIAY-PHEP-FluidR3.txt
+Nhạc màn hình đầu (nhac/mo_a.m4a): phối lại đoạn dạo bài "Mất Tích" của Ngọt.
 
 ======================================================================
 PeerJS
